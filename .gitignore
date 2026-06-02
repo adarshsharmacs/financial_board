@@ -1,0 +1,8 @@
+config.py
+*.csv
+*.json
+data/
+logs/
+*.pyc
+__pycache__/
+.env
